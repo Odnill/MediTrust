@@ -1,0 +1,4012 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-09-27T11:30:44Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/273002552",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Salle de Soin",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1249126,
+          13.5023714
+        ]
+      },
+      "id": "way/273002552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/273008342",
+        "addr:street": "Avenue Kaocen",
+        "amenity": "hospital",
+        "check_date": "2024-02-20",
+        "healthcare": "yes",
+        "healthcare:speciality": "dermatovenereology;dermatology;der",
+        "internet_access": "no",
+        "name": "Centre National Dermatho-Lèpre",
+        "name:en": "National Centre For Dermatology and Leprology",
+        "name:fr": "Centre National Dermatho-Lèpre",
+        "operator": "Fondation Raoul Faulereau",
+        "operator:type": "public",
+        "payment:cash": "yes",
+        "source": "survey;local knowledge",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1197548,
+          13.5324981
+        ]
+      },
+      "id": "way/273008342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/305185997",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Collègues Maryama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1360744,
+          13.5158061
+        ]
+      },
+      "id": "node/305185997"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/308752310",
+        "addr:city": "Niamey",
+        "addr:street": "Avenue François Mitterrand",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital National de Niamey",
+        "name:en": "National Hospital of Niamey",
+        "name:fr": "Hôpital National de Niamey",
+        "source": "survery;mappingforniger",
+        "wikidata": "Q6973409",
+        "wikipedia": "de:Nationalkrankenhaus Niamey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1012813,
+          13.512975
+        ]
+      },
+      "id": "way/308752310"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/309895496",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Dispensaire Boukoki",
+        "opening_hours": "24/7",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1204884,
+          13.5334728
+        ]
+      },
+      "id": "way/309895496"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313223242",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "CURE Niger",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1163902,
+          13.5508994
+        ]
+      },
+      "id": "way/313223242"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/399591443",
+        "amenity": "hospital",
+        "name": "Alissa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1043893,
+          13.5187259
+        ]
+      },
+      "id": "way/399591443"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/442543034",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "Hopital Regional Poudrière",
+        "project:pdevii": "yes",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1378611,
+          13.5139742
+        ]
+      },
+      "id": "way/442543034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450141217",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "CSI de Boukoki 4",
+        "name:en": "Boukoki 4 Health Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1280241,
+          13.5321481
+        ]
+      },
+      "id": "way/450141217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453649697",
+        "addr:street": "Rue de la Magia",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Clinique Afoua",
+        "name:en": "Afoua Clinic",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0980186,
+          13.5281604
+        ]
+      },
+      "id": "way/453649697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/454227846",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "CSI DE TALLADJE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1528423,
+          13.4975541
+        ]
+      },
+      "id": "way/454227846"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/482500482",
+        "addr:city": "Niamey",
+        "amenity": "pharmacy",
+        "building": "yes",
+        "name": "Pharmacie Récasement",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0869803,
+          13.5407639
+        ]
+      },
+      "id": "way/482500482"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/508670929",
+        "amenity": "pharmacy",
+        "building": "yes",
+        "name": "Pharmacie 2e Forage",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0824471,
+          13.5407942
+        ]
+      },
+      "id": "way/508670929"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/548626314",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "Hôpital Général de Référence de Niamey",
+        "operator": "public",
+        "short_name": "HGR",
+        "source": "Mapbox",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.091966,
+          13.5860024
+        ]
+      },
+      "id": "way/548626314"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/654603360",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0991975,
+          13.5009252
+        ]
+      },
+      "id": "way/654603360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/660278116",
+        "amenity": "clinic",
+        "barrier": "wall",
+        "healthcare": "clinic",
+        "name": "ANBEF",
+        "name:ar": "عيادة دار السلام",
+        "operator": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1074817,
+          13.5472843
+        ]
+      },
+      "id": "way/660278116"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361619",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopital Militaire",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1207325,
+          13.4921927
+        ]
+      },
+      "id": "way/789361619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361620",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "layer": "1",
+        "name": "Clinique Jean Caba",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1118933,
+          13.506825
+        ]
+      },
+      "id": "way/789361620"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361621",
+        "addr:city": "Niamey",
+        "addr:country": "NE",
+        "addr:street": "Rue LM - 7",
+        "alt_name": "CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Universitaire",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0806401,
+          13.5032621
+        ]
+      },
+      "id": "way/789361621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361623",
+        "addr:street": "Boulevard de la Liberté",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Polycliniques Magori",
+        "name:en": "Magori Policlinics",
+        "opening_hours": "24/7",
+        "project:mappingforniger": "yes",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1283385,
+          13.5033644
+        ]
+      },
+      "id": "way/789361623"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361633",
+        "amenity": "hospital",
+        "check_date": "2024-06-27",
+        "healthcare": "hospital",
+        "name": "Maternité Issaka Gazobi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1115469,
+          13.5101605
+        ]
+      },
+      "id": "way/789361633"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361634",
+        "addr:street": "Avenue Idrissa Alaoma",
+        "amenity": "hospital",
+        "check_date": "2024-02-20",
+        "emergency": "no",
+        "healthcare": "yes",
+        "healthcare:speciality": "general;emergency",
+        "internet_access": "no",
+        "name": "Centre de Santé Intégré de Boukoki",
+        "name:en": "Health Integred Center of Boukoki",
+        "name:fr": "Centre de Santé Intégré de Boukoki",
+        "operator:type": "public",
+        "payment:cards": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1201497,
+          13.5329932
+        ]
+      },
+      "id": "way/789361634"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361637",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Maternité Poudrière",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1378204,
+          13.5145526
+        ]
+      },
+      "id": "way/789361637"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361638",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSI Lamordé",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0778795,
+          13.5081546
+        ]
+      },
+      "id": "way/789361638"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361639",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital de Gawèye",
+        "source": "survey",
+        "wikidata": "Q64760712",
+        "wikipedia": "de:Distriktkrankenhaus Gawèye",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1070066,
+          13.4874114
+        ]
+      },
+      "id": "way/789361639"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361642",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSI/Karadjé",
+        "source": "survery",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0907763,
+          13.494039
+        ]
+      },
+      "id": "way/789361642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789361657",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopital Ophtalmologue Makka",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1469304,
+          13.5094712
+        ]
+      },
+      "id": "way/789361657"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/789960497",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre de la Femme et de l'Enfant",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0915968,
+          13.5353887
+        ]
+      },
+      "id": "way/789960497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/909590199",
+        "access": "permit",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Military basecamp Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1646593,
+          13.4943621
+        ]
+      },
+      "id": "way/909590199"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1090511774",
+        "amenity": "hospital",
+        "fixme": "not observed on imagery. Please confirm",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1427207,
+          13.5061178
+        ]
+      },
+      "id": "way/1090511774"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1128318586",
+        "addr:city": "Niamey",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatric_surgery;general;paediatrics;gynaecology;orthopaedics;cardiology;surgery;endocrinology;maternité",
+        "name": "Clinique Médicale Innovation",
+        "phone": "+227 88350835 / 80295720",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0916588,
+          13.558105
+        ]
+      },
+      "id": "way/1128318586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1158693494",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre de Santé Integré de Dar Es Salam",
+        "operator": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1047891,
+          13.5501253
+        ]
+      },
+      "id": "way/1158693494"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159711722",
+        "amenity": "hospital",
+        "healthcare": "yes",
+        "name": "Dispensaire Boukoki",
+        "source": "survey",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1204086,
+          13.5337883
+        ]
+      },
+      "id": "way/1159711722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186878593",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "MATERNITE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1993275,
+          13.5374415
+        ]
+      },
+      "id": "way/1186878593"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1283586610",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1175692,
+          13.5509853
+        ]
+      },
+      "id": "way/1283586610"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1304235873",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;echographie;maternity",
+        "name": "Clinique Bani Bani",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0697802,
+          13.4925355
+        ]
+      },
+      "id": "way/1304235873"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1687527812",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie chateau 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0962926,
+          13.5220366
+        ]
+      },
+      "id": "node/1687527812"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1688801751",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "La patience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.119102,
+          13.5125461
+        ]
+      },
+      "id": "node/1688801751"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1692510749",
+        "addr:housenumber": "51",
+        "addr:street": "Avenue de l'islam",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Temple",
+        "name:ar": "معبد الصيدلة",
+        "phone": "20734790"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1226249,
+          13.5110242
+        ]
+      },
+      "id": "node/1692510749"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1858627985",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Assalam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.08113,
+          13.5313748
+        ]
+      },
+      "id": "node/1858627985"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2403592489",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Cité Caisse",
+        "project:mappingforniger": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1282891,
+          13.546934
+        ]
+      },
+      "id": "node/2403592489"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2403592496",
+        "addr:district": "Arrondissement Communal Niamey 2",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Banifandou 2",
+        "source": "survey;project:mappingforniger"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1230021,
+          13.5488945
+        ]
+      },
+      "id": "node/2403592496"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2418796631",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Deyzeibon",
+        "project:mappingforniger": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1120305,
+          13.5227428
+        ]
+      },
+      "id": "node/2418796631"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2418796632",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Grand marché",
+        "project:mappingforniger": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1169866,
+          13.5149228
+        ]
+      },
+      "id": "node/2418796632"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2447900502",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "general",
+        "name": "Service Medico-Social",
+        "opening_hours": "24/7",
+        "operator": "CROU Niamey",
+        "operator:type": "government",
+        "source": "survey",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0991524,
+          13.5010275
+        ]
+      },
+      "id": "node/2447900502"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2703832416",
+        "addr:street": "Avenue de L'Ader",
+        "amenity": "pharmacy",
+        "drive_through": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Arewa",
+        "opening_hours": "Mo-Fr 08:00-22:00+"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1231441,
+          13.5316743
+        ]
+      },
+      "id": "node/2703832416"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2715738931",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Any Koira"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1249403,
+          13.5142168
+        ]
+      },
+      "id": "node/2715738931"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2724924473",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "yes",
+        "name": "Maternité Boukoki",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1195422,
+          13.5339247
+        ]
+      },
+      "id": "node/2724924473"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2730678919",
+        "addr:street": "Avenue Kaocen",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Askia",
+        "name:en": "Askia Pharmacy",
+        "name:fr": "Pharmacie Askia",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1143812,
+          13.5349746
+        ]
+      },
+      "id": "node/2730678919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3123286900",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Couronne Nord"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1257246,
+          13.5393257
+        ]
+      },
+      "id": "node/3123286900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3156028752",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Gawèye",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1060079,
+          13.4876367
+        ]
+      },
+      "id": "node/3156028752"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3156262246",
+        "amenity": "pharmacy",
+        "contact:phone": "735440",
+        "name": "Pharmacie Populaire Rive Droite",
+        "source": "survery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0960849,
+          13.4929229
+        ]
+      },
+      "id": "node/3156262246"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3156272879",
+        "amenity": "clinic",
+        "fax": "11814",
+        "name": "Polyclinique Alhamdoulilahi",
+        "operator": "Docteur Souna",
+        "operator:type": "private",
+        "phone": "20315890",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0973607,
+          13.4852771
+        ]
+      },
+      "id": "node/3156272879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3174728020",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du 3 Août",
+        "name:fr": "Pharmacie du 3 Août",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1031188,
+          13.5345287
+        ]
+      },
+      "id": "node/3174728020"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3180552506",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0830041,
+          13.5335463
+        ]
+      },
+      "id": "node/3180552506"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3180666842",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Maternité Yantala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0924082,
+          13.536248
+        ]
+      },
+      "id": "node/3180666842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3180841746",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Camping Yantala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0789839,
+          13.5349837
+        ]
+      },
+      "id": "node/3180841746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3184386466",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique d'Iran",
+        "name:ar": "عيادة إيران",
+        "operator": "Red Crescent",
+        "operator:ar": "الهلال الأحمر"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09228,
+          13.5242995
+        ]
+      },
+      "id": "node/3184386466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3184480729",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Point D"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0984581,
+          13.5195699
+        ]
+      },
+      "id": "node/3184480729"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3184480730",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Rond Point",
+        "source": "survery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1040416,
+          13.5171632
+        ]
+      },
+      "id": "node/3184480730"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186526972",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Route Tillabery",
+        "source": "survery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0572069,
+          13.5392434
+        ]
+      },
+      "id": "node/3186526972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186532093",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Chateau 8",
+        "source": "survery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0862557,
+          13.5343286
+        ]
+      },
+      "id": "node/3186532093"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191204650",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Akika"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0881937,
+          13.5253022
+        ]
+      },
+      "id": "node/3191204650"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191286214",
+        "addr:housenumber": "113",
+        "addr:street": "Avenue de l'OUA",
+        "amenity": "pharmacy",
+        "contact:phone": "+227 20741818",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Carréfour 6ème",
+        "phone": "20741818",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1297381,
+          13.5030054
+        ]
+      },
+      "id": "node/3191286214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191286215",
+        "addr:street": "Boulevard de la Liberté",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Ténéré",
+        "phone": "20742898"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1238274,
+          13.5080049
+        ]
+      },
+      "id": "node/3191286215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191286216",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de l'OUA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1359668,
+          13.507794
+        ]
+      },
+      "id": "node/3191286216"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191286217",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Nouveau Marché",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1264632,
+          13.5050455
+        ]
+      },
+      "id": "node/3191286217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191305347",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Saye",
+        "name:fr": "Pharmacie Saye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0990103,
+          13.5381977
+        ]
+      },
+      "id": "node/3191305347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191305348",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de Liberté"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1135312,
+          13.5195927
+        ]
+      },
+      "id": "node/3191305348"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195347161",
+        "amenity": "pharmacy",
+        "name": "Phamacie Haro Banda",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0976083,
+          13.4836403
+        ]
+      },
+      "id": "node/3195347161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195569393",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "name": "pharmacie Amina",
+        "source": "survery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0911117,
+          13.5439854
+        ]
+      },
+      "id": "node/3195569393"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3201241937",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Biopharm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1154512,
+          13.5149906
+        ]
+      },
+      "id": "node/3201241937"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3201241941",
+        "addr:street": "Boulevard de l'independance",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Populaire Soni",
+        "name:en": "Pharmacy of Soni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1226049,
+          13.5201644
+        ]
+      },
+      "id": "node/3201241941"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3259681309",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Phamacie Djeddah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1214387,
+          13.5372305
+        ]
+      },
+      "id": "node/3259681309"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3265473220",
+        "addr:street": "Boulevard de l'independance",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Phamacie de l'Indépendance",
+        "name:en": "Phamacy of Indépendance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1216996,
+          13.5183722
+        ]
+      },
+      "id": "node/3265473220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3307135814",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Nordiré",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0736278,
+          13.4943625
+        ]
+      },
+      "id": "node/3307135814"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3674131952",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Mali Béro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1069586,
+          13.5306536
+        ]
+      },
+      "id": "node/3674131952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3674139426",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Boumi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1185043,
+          13.5523371
+        ]
+      },
+      "id": "node/3674139426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3674139427",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Mutialiste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1124786,
+          13.5510687
+        ]
+      },
+      "id": "node/3674139427"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3674139428",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Sabo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1112159,
+          13.5421054
+        ]
+      },
+      "id": "node/3674139428"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3715036723",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Cité Chinoise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1110138,
+          13.5580903
+        ]
+      },
+      "id": "node/3715036723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3715036724",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Francophonie",
+        "phone": "+227 20322030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1103842,
+          13.5671928
+        ]
+      },
+      "id": "node/3715036724"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3719111214",
+        "amenity": "pharmacy",
+        "name": "Pharmacie 2e Forage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0824012,
+          13.5408369
+        ]
+      },
+      "id": "node/3719111214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3766909068",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Canada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1295645,
+          13.5090968
+        ]
+      },
+      "id": "node/3766909068"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3766909069",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Lako",
+        "name:en": "Pharmacy of Lako"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1205504,
+          13.5242051
+        ]
+      },
+      "id": "node/3766909069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3792287452",
+        "amenity": "clinic",
+        "healthcare": "centre",
+        "name": "CSI de Gamkalé",
+        "operator:type": "government_facility-public",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1236283,
+          13.4959999
+        ]
+      },
+      "id": "node/3792287452"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3939372294",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Phamacie Cité Faycal",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1341766,
+          13.5037668
+        ]
+      },
+      "id": "node/3939372294"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4399622830",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de l'Air",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1457456,
+          13.5095742
+        ]
+      },
+      "id": "node/4399622830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4399622831",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie des Produits Vétérinaires",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1299989,
+          13.5025312
+        ]
+      },
+      "id": "node/4399622831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185704",
+        "amenity": "clinic",
+        "name": "Centre de Santé Intégré - CSI de Saga",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1396862,
+          13.4713501
+        ]
+      },
+      "id": "node/4402185704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185707",
+        "amenity": "clinic",
+        "name": "Clinique Fanta",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1296992,
+          13.4858475
+        ]
+      },
+      "id": "node/4402185707"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185744",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Bassora",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.153078,
+          13.5022844
+        ]
+      },
+      "id": "node/4402185744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185745",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Route Filingué",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1486764,
+          13.5189246
+        ]
+      },
+      "id": "node/4402185745"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185746",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Saga",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1393829,
+          13.4720472
+        ]
+      },
+      "id": "node/4402185746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185747",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Wadata",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1424799,
+          13.5131183
+        ]
+      },
+      "id": "node/4402185747"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4402185748",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de Gamkalé",
+        "name:ar": "صيدلية غامكالي",
+        "project:pdevii": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1227156,
+          13.494926
+        ]
+      },
+      "id": "node/4402185748"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4486156088",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Omersa",
+        "operator:type": "private",
+        "source": "knowledge;bing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1219883,
+          13.5241086
+        ]
+      },
+      "id": "node/4486156088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4487836737",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Banizoumbou",
+        "source": "survey;bing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1181737,
+          13.5200262
+        ]
+      },
+      "id": "node/4487836737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4496749407",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Cabinet de Soin Gayi",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.122154,
+          13.5262121
+        ]
+      },
+      "id": "node/4496749407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4519774189",
+        "addr:city": "Niamey",
+        "addr:country": "NE",
+        "addr:district": "Arrondissement Communal Niamey 2",
+        "addr:street": "Rue NB - 25",
+        "amenity": "pharmacy",
+        "contact:phone": "+227 20739177",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie des Écoles Missions",
+        "name:fr": "Pharmacie des Écoles Missions",
+        "source": "survey",
+        "source:date": "2016-11-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1094506,
+          13.5148433
+        ]
+      },
+      "id": "node/4519774189"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4621410443",
+        "addr:street": "Avenue du Président Lubke",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie El Nasr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1109165,
+          13.510391
+        ]
+      },
+      "id": "node/4621410443"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4801205921",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Fassa",
+        "name:fr": "Pharmacie Fassa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0700488,
+          13.558202
+        ]
+      },
+      "id": "node/4801205921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4801205922",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "CSI koubia Nord",
+        "name:fr": "CSI koubia Nord"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0690593,
+          13.5588176
+        ]
+      },
+      "id": "node/4801205922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4853219439",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de la Croix Rouge",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1142995,
+          13.5096696
+        ]
+      },
+      "id": "node/4853219439"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4853219521",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Centre de Santé Integré la Republique",
+        "opening_hours": "Mo-Su,PH 00:00-00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1139093,
+          13.510658
+        ]
+      },
+      "id": "node/4853219521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4853387368",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Kassai",
+        "name:en": "Kassai Pharmacy",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1161355,
+          13.5216582
+        ]
+      },
+      "id": "node/4853387368"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4894591745",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du Complexe",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1346495,
+          13.5228774
+        ]
+      },
+      "id": "node/4894591745"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4894600299",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Tajéjé",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1934395,
+          13.4639784
+        ]
+      },
+      "id": "node/4894600299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4912449936",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1422857,
+          13.5421408
+        ]
+      },
+      "id": "node/4912449936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4916021115",
+        "addr:street": "BF",
+        "amenity": "pharmacy",
+        "description": "vente des produits pharmaceutiques",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie DOM",
+        "opening_hours": "Mo-Fr 08:00-21:00",
+        "phone": "20360709"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1317156,
+          13.5445657
+        ]
+      },
+      "id": "node/4916021115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4935629202",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Couronne Nord"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1253586,
+          13.5379953
+        ]
+      },
+      "id": "node/4935629202"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4964111859",
+        "addr:street": "Avenue de l'Ader",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du College Lako"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1214272,
+          13.526449
+        ]
+      },
+      "id": "node/4964111859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4987320130",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Maison Économique",
+        "opening_hours": "Mo-Fr 08:00-21:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1190739,
+          13.5091682
+        ]
+      },
+      "id": "node/4987320130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5025366324",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Nour",
+        "name:ar": "صيدلية النور"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1265351,
+          13.5244402
+        ]
+      },
+      "id": "node/5025366324"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5050699279",
+        "amenity": "clinic",
+        "name": "CSI bobiel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0824988,
+          13.559819
+        ]
+      },
+      "id": "node/5050699279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5124211535",
+        "amenity": "pharmacy",
+        "name": "Lossogoungoun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.036952,
+          13.5390377
+        ]
+      },
+      "id": "node/5124211535"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5164476831",
+        "addr:street": "Avenue de l'Arewa",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dispensaire Arewa",
+        "name:en": "Arewa Clinic",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1275242,
+          13.5272592
+        ]
+      },
+      "id": "node/5164476831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5201890170",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Al-Afya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1233038,
+          13.565368
+        ]
+      },
+      "id": "node/5201890170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5209841555",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Centrale 2",
+        "name:en": "Pharmacy Central 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1115543,
+          13.5150203
+        ]
+      },
+      "id": "node/5209841555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5235393295",
+        "addr:city": "Niamey",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie SOS",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1039677,
+          13.5510379
+        ]
+      },
+      "id": "node/5235393295"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5268608808",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Centrale Seif Pharma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1077981,
+          13.5344941
+        ]
+      },
+      "id": "node/5268608808"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5268689327",
+        "addr:street": "Avenue Idrissa Alaoma",
+        "amenity": "clinic",
+        "check_date": "2024-02-20",
+        "healthcare": "clinic",
+        "healthcare:speciality": "clinic",
+        "internet_access": "no",
+        "name": "Centre Médical Al-Fayçal",
+        "name:en": "Al-Fayçal Medical Center",
+        "name:fr": "Centre Médical Al-Fayçal",
+        "opening_hours": "24/7",
+        "operator:type": "community",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1201407,
+          13.5304967
+        ]
+      },
+      "id": "node/5268689327"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5273396423",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Soukou"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0571383,
+          13.5517617
+        ]
+      },
+      "id": "node/5273396423"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5460598123",
+        "addr:street": "Boulevard Mali Bero",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Polycliniques Wangari",
+        "name:en": "Wangari Polyclinics",
+        "name:fr": "Polycliniques Wanagari",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1091338,
+          13.5327172
+        ]
+      },
+      "id": "node/5460598123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5479185345",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name:en": "lazaret Pharmacy",
+        "name:fr": "Pharmacie Lazaret",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1243873,
+          13.5519727
+        ]
+      },
+      "id": "node/5479185345"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5577837121",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Dan Gao"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1399745,
+          13.5253953
+        ]
+      },
+      "id": "node/5577837121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5598583663",
+        "amenity": "pharmacy",
+        "name": "Pharmacie des Urgences"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0816745,
+          13.5033224
+        ]
+      },
+      "id": "node/5598583663"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5752001821",
+        "addr:housenumber": "11",
+        "addr:street": "Rue de la Tunisie, KL - 43",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie du 2ème Arrondissement",
+        "phone": "20733338"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1258088,
+          13.5185594
+        ]
+      },
+      "id": "node/5752001821"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5910644032",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Maternité Dan Gao",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1441981,
+          13.5300789
+        ]
+      },
+      "id": "node/5910644032"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6069766485",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie le Gorouol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1001275,
+          13.5649897
+        ]
+      },
+      "id": "node/6069766485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6069766585",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Mamar Kassai"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1018431,
+          13.5642172
+        ]
+      },
+      "id": "node/6069766585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6237851386",
+        "amenity": "clinic",
+        "name": "Malika"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1487926,
+          13.563172
+        ]
+      },
+      "id": "node/6237851386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6280637070",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharamcie Lazaret",
+        "name:fr": "Pharamcie Lazaret",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1117957,
+          13.5522074
+        ]
+      },
+      "id": "node/6280637070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6399687892",
+        "addr:street": "Rue LZ - 02",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie la Renaissance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1346078,
+          13.5486519
+        ]
+      },
+      "id": "node/6399687892"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6439648185",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinic Olivia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1325641,
+          13.5370142
+        ]
+      },
+      "id": "node/6439648185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6518603095",
+        "amenity": "hospital",
+        "description:fr": "Centre de référénce pour le test PCR Covid-19",
+        "healthcare": "hospital",
+        "healthcare:speciality": "vaccination",
+        "name": "Centre de Recherche Médicale et Sanitaire",
+        "shop": "medical_supply",
+        "website": "www.cermes.net"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0888117,
+          13.5284305
+        ]
+      },
+      "id": "node/6518603095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6534402886",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Kirkissoye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1117891,
+          13.4807413
+        ]
+      },
+      "id": "node/6534402886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6535321988",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie des Arènes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1383126,
+          13.5159656
+        ]
+      },
+      "id": "node/6535321988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6535361985",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie ZANNA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1463587,
+          13.5365936
+        ]
+      },
+      "id": "node/6535361985"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6541106764",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Sahatt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1299888,
+          13.5489196
+        ]
+      },
+      "id": "node/6541106764"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6560589386",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Bellevue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1121446,
+          13.5470054
+        ]
+      },
+      "id": "node/6560589386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6560657944",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Concorde"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0982256,
+          13.534058
+        ]
+      },
+      "id": "node/6560657944"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6564557886",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Goudel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0475462,
+          13.5324187
+        ]
+      },
+      "id": "node/6564557886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6564557986",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Maoga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0316611,
+          13.5426453
+        ]
+      },
+      "id": "node/6564557986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6564558385",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie ZARA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0800212,
+          13.555974
+        ]
+      },
+      "id": "node/6564558385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6566543889",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie VIDAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0875279,
+          13.5518816
+        ]
+      },
+      "id": "node/6566543889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6566543987",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Route Tillaberi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0701029,
+          13.5427858
+        ]
+      },
+      "id": "node/6566543987"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6578106532",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Real"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1075433,
+          13.5919802
+        ]
+      },
+      "id": "node/6578106532"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6602241843",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique de la Cité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1322238,
+          13.5027261
+        ]
+      },
+      "id": "node/6602241843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6656089249",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Lumière"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1296152,
+          13.5399512
+        ]
+      },
+      "id": "node/6656089249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6656099485",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Cabinet de Soins Mehdi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1099163,
+          13.5698468
+        ]
+      },
+      "id": "node/6656099485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6679876705",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "pharmacopé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0815204,
+          13.5376728
+        ]
+      },
+      "id": "node/6679876705"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6679927123",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "UNIFARM.SA",
+        "opening_hours": "08:30-12:30,15:30-20:00",
+        "operator": "PHARMACIE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0831598,
+          13.5336632
+        ]
+      },
+      "id": "node/6679927123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6741711344",
+        "amenity": "clinic",
+        "name": "Cabinet de soins Providence"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0299363,
+          13.5477543
+        ]
+      },
+      "id": "node/6741711344"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6773976921",
+        "amenity": "pharmacy",
+        "name": "Santé plus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0819934,
+          13.5610714
+        ]
+      },
+      "id": "node/6773976921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6855837347",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Liptako",
+        "name:en": "Liptako Pharmacie",
+        "source": "survey, oamand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0951683,
+          13.4910685
+        ]
+      },
+      "id": "node/6855837347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6947623149",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Rayua Koira-Kano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0662136,
+          13.5384711
+        ]
+      },
+      "id": "node/6947623149"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6956016233",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Mali Bero"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1038579,
+          13.5510517
+        ]
+      },
+      "id": "node/6956016233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7695514586",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Sss"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1226371,
+          13.5076621
+        ]
+      },
+      "id": "node/7695514586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7816092808",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre National De Référence de la DREPANOCYTOSE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.111842,
+          13.5040195
+        ]
+      },
+      "id": "node/7816092808"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7944433809",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1039039,
+          13.5956412
+        ]
+      },
+      "id": "node/7944433809"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7993359084",
+        "amenity": "clinic",
+        "name": "CLINIQUE ZINDOME"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1145133,
+          13.4799217
+        ]
+      },
+      "id": "node/7993359084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8157989117",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Termius",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1131551,
+          13.5041345
+        ]
+      },
+      "id": "node/8157989117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8219107995",
+        "amenity": "clinic",
+        "name": "Mabeye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.086393,
+          13.5412927
+        ]
+      },
+      "id": "node/8219107995"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8230577284",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Noma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0905927,
+          13.5486912
+        ]
+      },
+      "id": "node/8230577284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8365040216",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Choukkrallah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0938467,
+          13.5742654
+        ]
+      },
+      "id": "node/8365040216"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8568611354",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0904555,
+          13.518705
+        ]
+      },
+      "id": "node/8568611354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8645199345",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Gamkalé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1209268,
+          13.4919198
+        ]
+      },
+      "id": "node/8645199345"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8827151205",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Clinique Sawki"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1195789,
+          13.572872
+        ]
+      },
+      "id": "node/8827151205"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8968843686",
+        "amenity": "clinic",
+        "name": "Alomar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0824874,
+          13.5617276
+        ]
+      },
+      "id": "node/8968843686"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9125845217",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Nima",
+        "phone": "+22720350054"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0927329,
+          13.5339922
+        ]
+      },
+      "id": "node/9125845217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9269784867",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Para & Pharmacie Vogues"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1064439,
+          13.527445
+        ]
+      },
+      "id": "node/9269784867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9466701481",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Collège Mariama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.135216,
+          13.5132074
+        ]
+      },
+      "id": "node/9466701481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9471078112",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie jangorgo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1419376,
+          13.5188793
+        ]
+      },
+      "id": "node/9471078112"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9789112717",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Sonuci Koubia",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su 08:30-13:00",
+        "phone": "0022720370850"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0637317,
+          13.5626366
+        ]
+      },
+      "id": "node/9789112717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9861902254",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1496188,
+          13.4893311
+        ]
+      },
+      "id": "node/9861902254"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10031365310",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1199171,
+          13.5199704
+        ]
+      },
+      "id": "node/10031365310"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10118448825",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Djam Nati"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0938988,
+          13.5696792
+        ]
+      },
+      "id": "node/10118448825"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10154387917",
+        "amenity": "clinic",
+        "name": "SantéPlus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0909099,
+          13.4910511
+        ]
+      },
+      "id": "node/10154387917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10156471740",
+        "amenity": "pharmacy",
+        "name": "Pharmacie route Torodi",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0901972,
+          13.4911365
+        ]
+      },
+      "id": "node/10156471740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10565110392",
+        "amenity": "hospital",
+        "name": "CSI Magama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1042371,
+          13.5938678
+        ]
+      },
+      "id": "node/10565110392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10567931237",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique médicale Innovation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0915575,
+          13.5580212
+        ]
+      },
+      "id": "node/10567931237"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10821594022",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Tawhid"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0998435,
+          13.5571613
+        ]
+      },
+      "id": "node/10821594022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10963206636",
+        "addr:street": "Avenue de l'Afrique",
+        "amenity": "pharmacy",
+        "name": "Pharmacie du Fleuve"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.125079,
+          13.4916079
+        ]
+      },
+      "id": "node/10963206636"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10963249900",
+        "amenity": "pharmacy",
+        "name": "Pharmacie gamkaley",
+        "opening_hours": "Mo-Fr 08:00-00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1227881,
+          13.4956075
+        ]
+      },
+      "id": "node/10963249900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11002752167",
+        "amenity": "pharmacy",
+        "name": "Pharmacie poste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1517928,
+          13.5211342
+        ]
+      },
+      "id": "node/11002752167"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11012826300",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Gobi",
+        "name:fr": "Pharmacie Gobi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0683491,
+          13.5334435
+        ]
+      },
+      "id": "node/11012826300"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11028070442",
+        "amenity": "hospital",
+        "description": "Koirategui",
+        "name": "CSI Foulan Koira"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1136027,
+          13.5864874
+        ]
+      },
+      "id": "node/11028070442"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11144052347",
+        "amenity": "clinic",
+        "healthcare": "yes",
+        "name": "Cabinet de Soin Privé Mariam",
+        "opening_hours": "Mo-Su,PH 00:00-00:00",
+        "operator": "Mariam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1377855,
+          13.5573686
+        ]
+      },
+      "id": "node/11144052347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11146329984",
+        "amenity": "clinic",
+        "name": "Clinic Harobanda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0859109,
+          13.4912691
+        ]
+      },
+      "id": "node/11146329984"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11169881074",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Massara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1382564,
+          13.511637
+        ]
+      },
+      "id": "node/11169881074"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11169886472",
+        "amenity": "clinic",
+        "name": "Clinique Baana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1294316,
+          13.520404
+        ]
+      },
+      "id": "node/11169886472"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11383096768",
+        "amenity": "pharmacy",
+        "name": "Pharmacie As-samad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1096913,
+          13.5743748
+        ]
+      },
+      "id": "node/11383096768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11383123296",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Malou"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1039111,
+          13.5663377
+        ]
+      },
+      "id": "node/11383123296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11383136388",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Imane"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1078119,
+          13.59048
+        ]
+      },
+      "id": "node/11383136388"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11455446295",
+        "amenity": "pharmacy",
+        "name": "Aliyyah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0628865,
+          13.5294294
+        ]
+      },
+      "id": "node/11455446295"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11459813531",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "name": "Pharmacie Kawsar",
+        "opening_hours": "Mo-Fr 09:00-21:00",
+        "operator": "Kawsar",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1338738,
+          13.5581183
+        ]
+      },
+      "id": "node/11459813531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11540343143",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie la Reférence"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.099341,
+          13.5142423
+        ]
+      },
+      "id": "node/11540343143"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11540343151",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Onppc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1006026,
+          13.514329
+        ]
+      },
+      "id": "node/11540343151"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11540434567",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de l'Hôpital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1007046,
+          13.5139505
+        ]
+      },
+      "id": "node/11540434567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11633825644",
+        "amenity": "clinic",
+        "name": "Clinique Sawki"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1218579,
+          13.5687416
+        ]
+      },
+      "id": "node/11633825644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11640647071",
+        "amenity": "clinic",
+        "name": "Clinique Afoua"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0981853,
+          13.5281926
+        ]
+      },
+      "id": "node/11640647071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647446968",
+        "amenity": "clinic",
+        "iso3": "ner",
+        "name": "Saguia",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1031576,
+          13.4664303
+        ]
+      },
+      "id": "node/11647446968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647448250",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "iso3": "ner",
+        "name": "Yaware",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0152549,
+          13.4852353
+        ]
+      },
+      "id": "node/11647448250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647662969",
+        "amenity": "clinic",
+        "iso3": "ner",
+        "name": "Bassora",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1601975,
+          13.5089889
+        ]
+      },
+      "id": "node/11647662969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647663969",
+        "amenity": "clinic",
+        "iso3": "ner",
+        "name": "Nord Lazaret",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1283328,
+          13.5607964
+        ]
+      },
+      "id": "node/11647663969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647668877",
+        "amenity": "clinic",
+        "iso3": "ner",
+        "name": "Lossogoungou",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0445728,
+          13.5426376
+        ]
+      },
+      "id": "node/11647668877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11647720570",
+        "amenity": "clinic",
+        "iso3": "ner",
+        "name": "Kongou Gorou",
+        "source": "MSFsurvey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2009208,
+          13.6066026
+        ]
+      },
+      "id": "node/11647720570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11823943868",
+        "amenity": "clinic",
+        "name": "Bani koubey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0977907,
+          13.566819
+        ]
+      },
+      "id": "node/11823943868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11994774266",
+        "amenity": "clinic",
+        "name": "Avicenne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1062876,
+          13.5572711
+        ]
+      },
+      "id": "node/11994774266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12078268171",
+        "amenity": "clinic",
+        "name": "Clinique Alissa",
+        "opening_hours": "Mo-Su,PH 00:00-00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1044008,
+          13.5187361
+        ]
+      },
+      "id": "node/12078268171"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12081569903",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Lawanrame"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1259464,
+          13.5353305
+        ]
+      },
+      "id": "node/12081569903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12081587637",
+        "amenity": "clinic",
+        "name": "Clinique Royale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1151513,
+          13.5518497
+        ]
+      },
+      "id": "node/12081587637"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12106745820",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dermatology;general;gynaecology;psychiatry;biochemistry",
+        "name": "DIRECTION DE SANITAIRE DE LA POLICE",
+        "operator": "POLICE",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1208251,
+          13.4967938
+        ]
+      },
+      "id": "node/12106745820"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12148543097",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Kalley 100m"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1360256,
+          13.5550857
+        ]
+      },
+      "id": "node/12148543097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12279822471",
+        "amenity": "clinic",
+        "name": "Lakouroussou"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1118986,
+          13.519254
+        ]
+      },
+      "id": "node/12279822471"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12430710684",
+        "amenity": "clinic",
+        "name": "Cabinet Wally Optique",
+        "phone": "99604747"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.121311,
+          13.5197281
+        ]
+      },
+      "id": "node/12430710684"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12495583019",
+        "amenity": "clinic",
+        "name": "Clinique Dicko"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0800531,
+          13.5626885
+        ]
+      },
+      "id": "node/12495583019"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12585455671",
+        "amenity": "clinic",
+        "name": "Clinique Handarya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0688125,
+          13.5432937
+        ]
+      },
+      "id": "node/12585455671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12585491577",
+        "amenity": "pharmacy",
+        "name": "Maraba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0375649,
+          13.563732
+        ]
+      },
+      "id": "node/12585491577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12730463009",
+        "amenity": "pharmacy",
+        "name": "Pharmacie Dine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0859162,
+          13.5447978
+        ]
+      },
+      "id": "node/12730463009"
+    }
+  ]
+}
